@@ -1,0 +1,7 @@
+dist
+node_modules
+coverage
+.git
+.vscode
+.env
+README.md
